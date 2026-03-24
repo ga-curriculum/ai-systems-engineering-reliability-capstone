@@ -1,0 +1,8 @@
+# MediRoute triage-api requirements
+# Note: these versions have not been updated since initial deployment (Q3 2024)
+fastapi==0.95.0
+pydantic==1.10.0
+uvicorn==0.20.0
+httpx==0.23.0
+python-multipart==0.0.5
+cryptography==38.0.0
